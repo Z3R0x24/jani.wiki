@@ -11,7 +11,7 @@ All you need to do is create an instance of `Keyframes` and then pass it to the 
 
 If none of that made sense to you and you don't want to waste time figuring it out yourself, use the links below to read the detailed info about it. I'll try to go into great detail, so it might look a little complicated, but I promise it's pretty easy.
 
-### Keyframes class [WIP]
+### [Keyframes class](https://github.com/Z3R0x24/jani/wiki/Keyframes-class)
 ### Animation class [WIP]
 ### Animator class [WIP]
 ### Tween class [WIP]
