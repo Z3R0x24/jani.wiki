@@ -7,7 +7,7 @@ You can create an instance of `Keyframes` directly like this:
 ```java
 Keyframes frames = new Keyframes(type, unit);
 ```
-Where `type` is the data type held and `unit` is the unit for the key frame instant (as in time). These should be values of the `Type` and `Unit` enums respectively (refer to [Supported data types](https://github.com/Z3R0x24/jani/wiki/_new#supported-data-types) and [Supported instant units](https://github.com/Z3R0x24/jani/wiki/_new#supported-instant-units) for more information). For example:
+Where `type` is the data type held and `unit` is the unit for the key frame instant (as in time). These should be values of the `Type` and `Unit` enums respectively (refer to [Supported data types](https://github.com/Z3R0x24/jani/wiki/Keyframes-class#supported-data-types) and [Supported instant units](https://github.com/Z3R0x24/jani/wiki/Keyframes-class#supported-instant-units) for more information). For example:
 
 ```java
 Keyframes frames = new Keyframes(Keyframes.Type.INT, Keyframes.Unit.PERCENT);
@@ -23,7 +23,7 @@ Where `instant` indicates _when_ `value` will occur. For example:
 
 ```frames.addKeyframe(33.33f, 25)```
 
-Considering the above declaration, this would mean that at `33.33%` the value should be `25`. You can keep adding key frames like this until you get the desired result, you don't have to worry about the order since they will arrange themselves by instant in ascending order; you don't have to worry about invalid instant values either, but have in mind the duration of your animation when using `SECOND` units (see [Instant unit constraints](https://github.com/Z3R0x24/jani/wiki/_new#supported-instant-units) for some extra info on this).
+Considering the above declaration, this would mean that at `33.33%` the value should be `25`. You can keep adding key frames like this until you get the desired result, you don't have to worry about the order since they will arrange themselves by instant in ascending order; you don't have to worry about invalid instant values either, but have in mind the duration of your animation when using `SECOND` units (see [Instant unit constraints](https://github.com/Z3R0x24/jani/wiki/Keyframes-class#instant-unit-constraints) for some extra info on this).
 
 All right, so this way of creating the object is well and all, but calling the function so many times gets tedious real fast, so you might prefer the second way, described next.
 
