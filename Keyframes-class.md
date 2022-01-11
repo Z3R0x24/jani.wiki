@@ -21,7 +21,9 @@ frames.addKeyframe(instant, value);
 ```
 Where `instant` indicates _when_ `value` will occur. For example:
 
-```frames.addKeyframe(33.33f, 25)```
+```java
+frames.addKeyframe(33.33f, 25)
+```
 
 Considering the above declaration, this would mean that at `33.33%` the value should be `25`. You can keep adding key frames like this until you get the desired result, you don't have to worry about the order since they will arrange themselves by instant in ascending order; you don't have to worry about invalid instant values either, but have in mind the duration of your animation when using `SECOND` units (see [Instant unit constraints](https://github.com/Z3R0x24/jani/wiki/Keyframes-class#instant-unit-constraints) for some extra info on this).
 
