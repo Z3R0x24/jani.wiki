@@ -25,7 +25,7 @@ Where `instant` indicates _when_ `value` will occur. For example:
 frames.addKeyframe(33.33f, 25)
 ```
 
-Considering the above declaration, this would mean that at `33.33%` the value should be `25`. You can keep adding key frames like this until you get the desired result, you don't have to worry about the order since they will arrange themselves by instant in ascending order; you don't have to worry about invalid instant values either, but have in mind the duration of your animation when using `SECOND` units (see [Instant unit constraints](https://github.com/Z3R0x24/jani/wiki/Keyframes-class#instant-unit-constraints) for some extra info on this).
+Considering the above declaration, this would mean that at `33.33%` (roughly a third of the animation) the value should be `25`. You can keep adding key frames like this until you get the desired result, you don't have to worry about the order since they will arrange themselves by instant in ascending order; you don't have to worry about invalid instant values either, but have in mind the duration of your animation when using `SECOND` units (see [Instant unit constraints](https://github.com/Z3R0x24/jani/wiki/Keyframes-class#instant-unit-constraints) for some extra info on this).
 
 All right, so this way of creating the object is well and all, but calling the function so many times gets tedious real fast, so you might prefer the second way, described next.
 
@@ -73,7 +73,7 @@ Finally, **braces** are optional, but I think they look cool. Don't leave braces
 
 Bellow are some examples of both valid and invalid strings.
 
-#### Valid syntax
+#### Valid syntax examples
 
 ```
 {
@@ -113,7 +113,7 @@ Bellow are some examples of both valid and invalid strings.
 }
 ```
 
-#### Invalid syntax
+#### Invalid syntax examples
 
 **Why?** - Instant unit is not specified, add either `%` or `s` to the first instant.
 ```
